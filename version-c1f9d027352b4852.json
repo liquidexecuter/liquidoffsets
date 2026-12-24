@@ -1,0 +1,18 @@
+{
+  "version": "version-c1f9d027352b4852",
+  "fakeDataModelPointer": "0x940D350",
+  "fakeDataModelRealOffset": "0x1F8",
+  "playersServiceRva": "0x118",
+  "localPlayerRva": "0x118",
+  "nameRva": "0x0",
+  "placeIdRva": "0x1A8",
+  "enUsModuleRva": "RUNTIME",
+  "enUsBytecodePtrRva": "0x118",
+  "luauStateRva": "RUNTIME",
+  "instanceChildrenStart": "0x70",
+  "instanceChildrenEnd": "0x8",
+  "instanceChildrenStride": "0x10",
+  "instanceClassName": "0x8",
+  "instanceClassDescriptor": "0x18",
+  "moduleScriptSource": "0x118"
+}
