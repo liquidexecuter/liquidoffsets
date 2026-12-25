@@ -15,5 +15,6 @@
   "instanceChildrenStride": "0x10",
   "instanceClassName": "0x8",
   "instanceClassDescriptor": "0x18",
+  "instanceNameContainer": "0x68",
   "moduleScriptSource": "0x118"
 }
