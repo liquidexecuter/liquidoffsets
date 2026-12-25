@@ -5,7 +5,7 @@
   "playersServiceRva": "RUNTIME",
   "localPlayerRva": "0x118",
   "playerUser": "0xA0",
-  "nameRva": "0x0",
+  "nameRva": "0x8",
   "placeIdRva": "RUNTIME",
   "enUsModuleRva": "RUNTIME",
   "enUsBytecodePtrRva": "0x118",
