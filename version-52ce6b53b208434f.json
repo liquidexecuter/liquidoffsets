@@ -17,5 +17,9 @@
   "instanceClassDescriptor": "0x18",
   "instanceNameContainer": "0x68",
   "moduleScriptSource": "0x118",
-  "guiServiceRobloxGui": "RUNTIME"
+  "guiServiceRobloxGui": "RUNTIME",
+  "scriptContext": "0x440",
+  "moduleBytecode": "0x120",
+  "bytecodePtr": "0x18",
+  "bytecodeSize": "0x28"
 }
